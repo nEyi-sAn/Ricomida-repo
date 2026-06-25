@@ -1,0 +1,53 @@
+#ricomida {
+    font-family: "Lobster", regular, cursive, sans-serif;
+    font-size: 39px;
+    color: #fff;
+}
+
+.header_botones button { 
+    background-color: transparent;
+    color: #212529;
+}
+
+footer {
+    font-family: "Lobster", regular, cursive, sans-serif;
+    font-size: 40px;
+    color: #fff;
+}
+
+main {
+    font-family: "cabin", regular, sans-serif
+}
+section {
+    font-family: "cabin", bold, sans-serif
+}
+
+.section_ingre_prepa {
+    padding-left: 25px;
+}
+
+ul {list-style: none;}
+
+h4 {
+    display: inline-block;
+    border-bottom: 1px solid #000;
+    padding-bottom: 4px;
+
+}
+
+footer h2 {
+    font-size: 3rem;
+}
+
+#titulo {
+    padding-top: 50px;
+}
+
+.carousel-indicators {
+    position: relative !important;
+    margin-top: 20px;
+}
+
+.carousel-indicators button {
+    background-color: #333 !important;
+}
